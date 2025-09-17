@@ -8,5 +8,16 @@
 @import 'bootstrap/scss/bootstrap';
 
 *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: "Share Tech Mono", monospace;
+}
+
+h1,p {
+    margin:0;
+}
+
+.header{
+    border-bottom: 1px solid #d8d8d8;
 }
