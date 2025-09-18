@@ -22,6 +22,7 @@ return new class extends Migration
             $table->integer('totale_carrozze')->unsigned();
             $table->boolean('in_orario')->default(true);
             $table->boolean('cancellato')->default(false);
+            $table->timestamps();
         });
     }
 
